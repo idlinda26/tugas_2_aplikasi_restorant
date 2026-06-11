@@ -7,7 +7,7 @@ public class Main {
     public static void main(String[] args) {
         boolean running = true;
         while (running) {
-            System.out.println("\n===== APLIKASI RESTORAN MANUS =====");
+            System.out.println("\n===== APLIKASI RESTORAN LINDA =====");
             System.out.println("1. Menu Pelanggan (Pesan)");
             System.out.println("2. Menu Admin (Kelola Menu)");
             System.out.println("3. Keluar");
